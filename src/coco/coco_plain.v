@@ -1,0 +1,1 @@
+Require Export l2all.

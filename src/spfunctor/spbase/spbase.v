@@ -1,0 +1,1 @@
+Require Export hott index wf IFunctor ISPFunctor RISPFunctor spfunctor_suppl sptactics.

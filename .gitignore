@@ -1,0 +1,25 @@
+*.aux
+*.vo
+*.vos
+*.vok
+*.glob
+*.cache
+*.coq
+*.conf
+*.d
+src/.DS_Store
+# CoqPilot auxiliary files
+*_cp_aux.v
+*.json
+*.html
+*.css
+*.DS_Store
+# tex files
+*.tex
+*.sty
+*.pdf
+*.gz
+*.out
+*.log
+*.fls
+*.fdb_latexmk

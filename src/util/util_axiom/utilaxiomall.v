@@ -1,0 +1,1 @@
+Require Export strong_em tfc_prop decidable_equality_classical.
